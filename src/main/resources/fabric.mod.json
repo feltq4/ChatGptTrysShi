@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "pocketboost",
+  "version": "${version}",
+  "name": "PocketBoost",
+  "description": "A lightweight client-side adaptive settings helper for Minecraft Java on Android and low-end devices.",
+  "authors": ["PocketBoost contributors"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.pocketboost.PocketBoostClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
